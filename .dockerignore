@@ -1,0 +1,24 @@
+# Keep secrets, local dependencies and git history out of the build context and the image,
+# at the top level and in any sub-folder.
+.env
+.env.*
+**/.env
+**/.env.*
+node_modules
+**/node_modules
+.git
+
+# Not needed to build the image.
+.gitignore
+.github
+.vscode
+.idea
+dist
+coverage
+tests
+docs
+*.md
+*.log
+Dockerfile
+.dockerignore
+docker-compose*.yml
